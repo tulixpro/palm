@@ -5,8 +5,7 @@
   "description": "Discord management bot for Roblox Notruf Hamburg roleplay communities",
   "main": "src/index.js",
   "scripts": {
-    "start": "node src/index.js",
-    "register-commands": "node src/deploy-commands.js"
+    "start": "node src/index.js"
   },
   "engines": {
     "node": ">=20"
