@@ -90,7 +90,7 @@ client.on(Events.InteractionCreate, async interaction => {
         "• Führerscheine / Driving licences: geplant / planned",
         "• Wirtschaftssystem / Economy: geplant / planned",
         "• Moderation & Protokolle / Moderation & logs: geplant / planned"
-      ].join("\\n"),
+      ].join("\n"),
       ephemeral: true
     });
   }
