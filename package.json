@@ -1,0 +1,19 @@
+{
+  "name": "nrh-city-management-bot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Discord management bot for Roblox Notruf Hamburg roleplay communities",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "register-commands": "node src/deploy-commands.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "discord.js": "^14.19.3",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0"
+  }
+}
