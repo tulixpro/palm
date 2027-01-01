@@ -4,7 +4,7 @@ const pending = new Map();
 const STATE_TTL_MS = 10 * 60 * 1000;
 
 function base64url(buffer) {
-  return buffer.toString("base64").replace(/=/g, "").replace(/\\+/g, "-").replace(/\\//g, "_");
+  return buffer.toString("base64").replace(/=/g, "").replace(/\+/g, "-").replace(/\//g, "_");
 }
 
 function createRobloxAuthorizationUrl({ discordId, guildId }) {
